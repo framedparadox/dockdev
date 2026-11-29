@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ — dockdev</title>
+  <meta name="description" content="How to quit dockdev, find a hidden dock, move it to another PC, and what the app does with a paste.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://framedparadox.github.io/dockdev/faq.html">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-bar">
+      <a class="wordmark" href="index.html"><img src="assets/mark.png" alt="" width="22" height="22">dockdev</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="index.html#tools">Tools</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="apps.html">Apps</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a class="nav-download" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Download</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Questions</h1>
+        <p>Short answers from the project README. If yours is not here, <a href="feedback.html">send a note</a> or <a href="https://github.com/framedparadox/dockdev/issues">open an issue</a>.</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="faq">
+        <details>
+          <summary>How do I quit dockdev?</summary>
+          <p>Right-click the tray icon and choose Quit dockdev, right-click the dock background and choose Quit, or open Settings from the gear. The dock is intentionally off the taskbar, so there is no taskbar close button.</p>
+        </details>
+        <details>
+          <summary>Where did my dock go after I snapped it?</summary>
+          <p>It auto-hides behind the edge. Reveal it by moving the pointer to that screen edge or onto the notch, by pressing Ctrl+Alt+A, or by clicking the tray icon. Turn off auto-hide in Settings, Dock to keep it always visible.</p>
+        </details>
+        <details>
+          <summary>The dock is off-screen after I unplugged a monitor.</summary>
+          <p>It is clamped onto a remaining screen at the next layout. Ctrl+Alt+A or the tray icon brings it back.</p>
+        </details>
+        <details>
+          <summary>Can I change what shows on the dock?</summary>
+          <p>Yes. Settings, Tools lists all nineteen with a show or hide switch, and Enable all turns every tool on. The Add-Tool gallery toggles the same thing. An icon's own right-click menu has Hide. Hiding a tool does not delete its settings.</p>
+        </details>
+        <details>
+          <summary>Will a huge paste crash it?</summary>
+          <p>No. Past 256 KB, live tokenization and the structure tree back off. Past 5 MB, formatting streams to the output without live highlighting. Past 50 MB of text, or 256 MB for a file read as bytes, dockdev refuses the input with a specific message rather than running out of memory.</p>
+        </details>
+        <details>
+          <summary>Does the Data Masker send my data anywhere, or log it?</summary>
+          <p>No. It runs entirely in-process. It never logs the text it analyses or the findings it produces. It finds common personal data — contact details, payment cards, national IDs, network identifiers, secrets, locations and key-only values — and masks them. It does not make a file compliant with any law.</p>
+        </details>
+        <details>
+          <summary>The shortcut does not work.</summary>
+          <p>Another app almost certainly holds that combination. Settings says so when it cannot register. Pick a different one, or switch the shortcut off.</p>
+        </details>
+        <details>
+          <summary>A tool that is clearly open has no dot.</summary>
+          <p>The open indicator only lights when Settings, General, Reuse the open window for a tool is on.</p>
+        </details>
+        <details>
+          <summary>Does it need admin rights?</summary>
+          <p>No. Everything, including Start with Windows, is per user. The startup entry shows in Task Manager, Startup apps, and turning it off there wins.</p>
+        </details>
+        <details>
+          <summary>Does it work on Windows 10?</summary>
+          <p>The floor is Windows 10 version 1809 (build 17763). It is designed and tested on Windows 11. Acrylic, rounded corners and the Mica Settings window look their best there.</p>
+        </details>
+        <details>
+          <summary>Where do I install it?</summary>
+          <p>The <a href="https://apps.microsoft.com/detail/9n9p794jzq7p">Microsoft Store</a> listing installs and updates dockdev for you. The portable zip on <a href="https://github.com/framedparadox/dockdev/releases/latest">GitHub Releases</a> unzips anywhere and runs dockdev.exe, with no separate .NET or Windows App Runtime install. The Store build hides the in-app update check. The zip leaves that check off until you turn it on.</p>
+        </details>
+        <details>
+          <summary>Why does SmartScreen warn me about the zip?</summary>
+          <p>Portable releases are not code-signed yet. Choose More info, then Run anyway. The Microsoft Store copy is signed by the Store.</p>
+        </details>
+        <details>
+          <summary>How do I move dockdev to another PC?</summary>
+          <p>Settings, General, Export saves the dock, every tool's settings and every app-wide preference to one file. Import it on the other PC. Importing replaces everything, so export the destination first if you want to keep what is there. There is no merge and no undo. A dock.json copied by hand into %AppData%\dockdev is the same format.</p>
+        </details>
+        <details>
+          <summary>How do I uninstall the portable version?</summary>
+          <p>Turn off Start with Windows, quit from the tray, then delete the folder you extracted and %AppData%\dockdev. That is everything dockdev wrote, apart from a diagnostic log at %Temp%\dockdev.log which the next launch would have overwritten anyway.</p>
+        </details>
+        <details>
+          <summary>Can I add a language you do not ship?</summary>
+          <p>Adding one is a single file. Copy src/dockdev/Strings/en.json, translate the values, and add the code to Loc.Available. The tests tell you if you missed a key. Corrections to the eight shipped languages are welcome too. Those translations are machine-assisted and not yet reviewed by native speakers.</p>
+        </details>
+        <details>
+          <summary>Can I add my own tool?</summary>
+          <p>Not yet. The catalog is nineteen built-in tools, defined in code. There is no plugin SDK. A hand-edited dock.json can point a pinned tool at a custom icon, and Use the default icon on the right-click menu clears it. There is no in-app icon picker yet.</p>
+        </details>
+        <details>
+          <summary>A large paste feels sluggish.</summary>
+          <p>That is the size budget doing its job. See the ceilings in the question above. The diagnostic log, if you need it, is %Temp%\dockdev.log. It never contains the text a tool processed.</p>
+        </details>
+        <details>
+          <summary>How do I reset everything?</summary>
+          <p>Settings, General, Reset dock to defaults, which asks first. Or close dockdev and delete %AppData%\dockdev\dock.json. The next launch seeds the seven default tools.</p>
+        </details>
+      </div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">dockdev</p>
+        <p>A floating dock of offline developer tools for Windows.</p>
+      </div>
+      <nav aria-label="Product">
+        <p class="foot-label">Product</p>
+        <a href="index.html#tools">Tools</a>
+        <a href="index.html#download">Download</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav aria-label="Help">
+        <p class="foot-label">Help</p>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="https://github.com/framedparadox/dockdev/issues">Issues</a>
+      </nav>
+      <nav aria-label="Elsewhere">
+        <p class="foot-label">Elsewhere</p>
+        <a href="apps.html">More apps</a>
+        <a href="about.html">Ajay Kontham</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a href="https://apps.microsoft.com/detail/9n9p794jzq7p">Microsoft Store</a>
+      </nav>
+    </div>
+    <p class="legal">Copyright © 2026 ʞɐ. Released under the <a href="https://github.com/framedparadox/dockdev/blob/main/LICENSE">MIT License</a>. Windows and Microsoft Store are trademarks of the Microsoft group of companies. dockdev is an independent project.</p>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

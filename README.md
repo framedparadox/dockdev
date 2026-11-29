@@ -15,6 +15,10 @@ one dock, always at hand.
 connection at all unless you switch on the optional update check.
 
 <p>
+  <a href="https://framedparadox.github.io/dockdev/"><strong>Website</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://apps.microsoft.com/detail/9n9p794jzq7p"><strong>Microsoft Store</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/framedparadox/dockdev/releases/latest"><strong>Download the latest zip</strong></a>
   &nbsp;·&nbsp;
   <a href="#install">Install</a>
@@ -204,8 +208,9 @@ tool's icon and that tool opens it instead, if it accepts that extension).
 **Portable ZIP** — download the latest release, unzip anywhere, run `dockdev.exe`. Self-contained: no
 .NET or Windows App Runtime install needed. Settings live in `%AppData%\dockdev`.
 
-**Microsoft Store** — not yet published; see [docs/store-submission.md](docs/store-submission.md)
-for the submission checklist in progress.
+**Microsoft Store** — [Get dockdev](https://apps.microsoft.com/detail/9n9p794jzq7p). The Store
+build updates itself, and the in-app update check is hidden there. The website is
+[framedparadox.github.io/dockdev](https://framedparadox.github.io/dockdev/).
 
 Windows 10 1809 (build 17763) or later; Windows 11 for the Mica and acrylic treatments. x64 and
 ARM64 builds are published for each release.
@@ -677,8 +682,10 @@ will tell you if you missed a key.
 
 **Does it need admin rights?** No. Everything (including "start with Windows") is per-user.
 
-**Is it on the Microsoft Store?** Not yet — the submission checklist is in progress; see
-[docs/store-submission.md](docs/store-submission.md). The portable ZIP is what ships today.
+**Is it on the Microsoft Store?** Yes —
+[apps.microsoft.com/detail/9n9p794jzq7p](https://apps.microsoft.com/detail/9n9p794jzq7p).
+The portable ZIP is still published on GitHub Releases. The Store build hides the in-app
+update check, because the Store delivers updates.
 
 **Does it work on Windows 10?** The floor is Windows 10 1809 (build 17763). It is designed and
 tested on Windows 11; acrylic, rounded corners and the Mica Settings window all look their best

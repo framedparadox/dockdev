@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dockdev — Paste it. Fix it. Nothing leaves your PC.</title>
+  <meta name="description" content="A native Windows dock of nineteen offline developer tools. Format JSON, decode a JWT, hash a file and mask personal data without anything you paste leaving your PC.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://framedparadox.github.io/dockdev/">
+  <meta property="og:title" content="dockdev — Paste it. Fix it. Nothing leaves your PC.">
+  <meta property="og:description" content="Nineteen offline developer tools on a glass dock for Windows. No account, no telemetry, no ads.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://framedparadox.github.io/dockdev/">
+  <meta property="og:image" content="https://framedparadox.github.io/dockdev/assets/json.png">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/mark.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-bar">
+      <a class="wordmark" href="index.html">
+        <img src="assets/mark.png" alt="" width="22" height="22">
+        dockdev
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="#tools">Tools</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="apps.html">Apps</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a class="nav-download" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Paste it. Fix it. Nothing leaves your PC.</h1>
+        <p class="lede">Nineteen developer tools on a glass dock for Windows. Format, decode, hash and mask without opening a browser.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Download</a>
+          <a class="quiet" href="https://github.com/framedparadox/dockdev/releases/latest">Portable zip</a>
+        </div>
+        <p class="version-line"><span class="num">Version 1.1.0.0</span> · Free · MIT License</p>
+      </div>
+      <figure class="hero-shot">
+        <img src="assets/json.png" width="887" height="682" alt="The dockdev dock above an empty JSON window. The prompt reads Paste JSON, XML or CSV here, with Format, Minify and an indent of 2.">
+        <figcaption>The dock sits above the tool it just opened. Version 1.1 on Windows. A fresh install pins seven tools; the strip in the pictures is one somebody arranged.</figcaption>
+      </figure>
+    </section>
+
+    <section class="chapter chapter-dark" id="privacy-promise">
+      <div class="wrap">
+        <h2>A website is the wrong place for a token.</h2>
+        <p class="intro">JSON, a JWT, a log full of addresses. The useful tools online all want the paste. dockdev does that work in a window on your machine. There is no account to create, and no telemetry, analytics, ads or crash reporting. The only network call is an update check, and it ships turned off. The Store build hides it, because the Store delivers updates.</p>
+        <p class="fine promise-follow">Text in a tool stays in memory until the window closes. The diagnostic log records failures, not what you pasted. The masker logs neither the text nor what it found.</p>
+        <p class="promise-follow"><a class="quiet on-dark" href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="compare">
+      <div class="wrap-wide">
+        <h2>Against a tab you do not control.</h2>
+        <p class="intro">Every one of these jobs already exists as a website. The question is where the paste goes.</p>
+        <div class="compare">
+          <div class="compare-head">
+            <span></span>
+            <span>A website</span>
+            <span>dockdev</span>
+          </div>
+          <div class="compare-row">
+            <h3>Where the paste goes</h3>
+            <p><span class="who">A website</span>Uploaded to a server you do not control.</p>
+            <p class="ours"><span class="who">dockdev</span>It never leaves the process on your PC.</p>
+          </div>
+          <div class="compare-row">
+            <h3>Offline</h3>
+            <p><span class="who">A website</span>Needs the network.</p>
+            <p class="ours"><span class="who">dockdev</span>Everything local. The only optional call is a version check against GitHub, off by default.</p>
+          </div>
+          <div class="compare-row">
+            <h3>Tracking and ads</h3>
+            <p><span class="who">A website</span>Often.</p>
+            <p class="ours"><span class="who">dockdev</span>Nothing is tracked. There is no account and no analytics.</p>
+          </div>
+          <div class="compare-row">
+            <h3>Reaching it</h3>
+            <p><span class="who">A website</span>Find the tab, remember the site, paste again.</p>
+            <p class="ours"><span class="who">dockdev</span>One click on the dock, quick-launch search, or a file dropped on the strip.</p>
+          </div>
+          <div class="compare-row">
+            <h3>A huge or hostile input</h3>
+            <p><span class="who">A website</span>Sometimes hangs the tab.</p>
+            <p class="ours"><span class="who">dockdev</span>Depth caps, size ceilings, and a timeout on every regular expression. Past the ceiling you get a message, not a frozen window.</p>
+          </div>
+          <div class="compare-row">
+            <h3>Cost</h3>
+            <p><span class="who">A website</span>Sometimes paywalled or rate-limited.</p>
+            <p class="ours"><span class="who">dockdev</span>Free, under the MIT license, and no account is required.</p>
+          </div>
+        </div>
+        <p class="note">The Data Masker finds and masks common personal data. It does not certify anything, and it does not make a file compliant with any law.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="tools">
+      <div class="wrap-wide">
+        <h2>Nineteen tools. One strip.</h2>
+        <p class="intro">Hover the dock. Icons swell under the pointer, the way they can in the app when magnify is on. Choose one to read what it does.</p>
+        <div class="dock-stage">
+          <img class="real-dock" src="assets/dock.png" width="380" height="47" alt="The dockdev strip on a light desktop: nine tool icons and a settings gear.">
+          <p class="note">The strip, at the size it is on screen.</p>
+          <div class="dock-frame">
+            <div class="dock-scroll">
+            <div class="dock" data-dock role="toolbar" aria-label="dockdev tools">
+              <button type="button" class="dock-item" data-tool="json" aria-pressed="true" aria-label="JSON. Format, validate and explore JSON. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-json"></use></svg>
+                <span class="dock-tip">JSON</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="formatter" aria-pressed="false" aria-label="Data Formatter. Beautify JSON, XML or CSV. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-lines"></use></svg>
+                <span class="dock-tip">Data Formatter</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="xml" aria-pressed="false" aria-label="XML. Format and validate XML.">
+                <svg aria-hidden="true"><use href="#i-xml"></use></svg>
+                <span class="dock-tip">XML</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="converter" aria-pressed="false" aria-label="Data Converter. Convert between JSON, XML and CSV.">
+                <svg aria-hidden="true"><use href="#i-convert"></use></svg>
+                <span class="dock-tip">Data Converter</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="base64" aria-pressed="false" aria-label="Base64. Encode and decode, with image preview. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-b64"></use></svg>
+                <span class="dock-tip">Base64</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="url" aria-pressed="false" aria-label="URL and Encoding.">
+                <svg aria-hidden="true"><use href="#i-link"></use></svg>
+                <span class="dock-tip">URL &amp; Encoding</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="jwt" aria-pressed="false" aria-label="JWT Decoder. Never verifies signatures. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-key"></use></svg>
+                <span class="dock-tip">JWT Decoder</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="hash" aria-pressed="false" aria-label="Hash and HMAC.">
+                <svg aria-hidden="true"><use href="#i-hash"></use></svg>
+                <span class="dock-tip">Hash &amp; HMAC</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="masker" aria-pressed="false" aria-label="Data Masker. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-shield"></use></svg>
+                <span class="dock-tip">Data Masker</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="text" aria-pressed="false" aria-label="Text Toolkit.">
+                <svg aria-hidden="true"><use href="#i-pen"></use></svg>
+                <span class="dock-tip">Text Toolkit</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="diff" aria-pressed="false" aria-label="Text Diff. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-diff"></use></svg>
+                <span class="dock-tip">Text Diff</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="regex" aria-pressed="false" aria-label="Regex Tester.">
+                <svg aria-hidden="true"><use href="#i-regex"></use></svg>
+                <span class="dock-tip">Regex Tester</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="uuid" aria-pressed="false" aria-label="UUID Generator.">
+                <svg aria-hidden="true"><use href="#i-uuid"></use></svg>
+                <span class="dock-tip">UUID</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="password" aria-pressed="false" aria-label="Password Generator.">
+                <svg aria-hidden="true"><use href="#i-lock"></use></svg>
+                <span class="dock-tip">Password</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="lorem" aria-pressed="false" aria-label="Lorem Ipsum.">
+                <svg aria-hidden="true"><use href="#i-lines"></use></svg>
+                <span class="dock-tip">Lorem Ipsum</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="color" aria-pressed="false" aria-label="Colour Converter.">
+                <svg aria-hidden="true"><use href="#i-color"></use></svg>
+                <span class="dock-tip">Colour</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="timestamp" aria-pressed="false" aria-label="Timestamp Converter. Pinned on a fresh install.">
+                <svg aria-hidden="true"><use href="#i-clock"></use></svg>
+                <span class="dock-tip">Timestamp</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="cron" aria-pressed="false" aria-label="Cron Parser.">
+                <svg aria-hidden="true"><use href="#i-cal"></use></svg>
+                <span class="dock-tip">Cron</span>
+              </button>
+              <button type="button" class="dock-item" data-tool="number" aria-pressed="false" aria-label="Number Base.">
+                <svg aria-hidden="true"><use href="#i-hash"></use></svg>
+                <span class="dock-tip">Number Base</span>
+              </button>
+              <span class="dock-rule" aria-hidden="true"></span>
+              <a class="dock-item" href="#settings">
+                <svg aria-hidden="true"><use href="#i-gear"></use></svg>
+                <span class="dock-tip">Settings</span>
+              </a>
+            </div>
+            </div>
+          </div>
+
+          <div class="readout" aria-live="polite">
+            <div>
+              <h3 id="tool-name">JSON</h3>
+              <p class="blurb" id="tool-blurb">Format, validate and explore JSON.</p>
+              <p class="seed-flag" id="tool-flag">Pinned the first time dockdev runs.</p>
+            </div>
+            <div>
+              <div class="pair" id="tool-pair">
+                <div>
+                  <p>Sample</p>
+                  <pre id="sample-in">{&quot;name&quot;:&quot;dockdev&quot;,&quot;offline&quot;:true,&quot;tools&quot;:19}</pre>
+                </div>
+                <div>
+                  <p>Result</p>
+                  <pre id="sample-out">{
+  &quot;name&quot;: &quot;dockdev&quot;,
+  &quot;offline&quot;: true,
+  &quot;tools&quot;: 19
+}</pre>
+                </div>
+              </div>
+              <p class="sample-note" id="sample-note">Pretty-printed at the app's default indent of 2. This sample ships with the page. Nothing you type here is sent anywhere, because this page does not ask you to paste.</p>
+            </div>
+          </div>
+        </div>
+
+        <label class="search">
+          <span class="visually-hidden">Search tools and aliases</span>
+          <input id="tool-search" type="search" placeholder="Search tools and aliases" autocomplete="off">
+        </label>
+        <p class="empty-search" id="search-empty" hidden>Nothing matches. In the app, epoch finds Timestamp, guid finds UUID, and redact finds the Data Masker.</p>
+
+        <div class="groups">
+          <div class="tool-group">
+            <h3>Format and convert</h3>
+            <ul class="catalog">
+              <li><button type="button" data-tool="json" data-alias="json" aria-pressed="true"><span>JSON</span><span>Format, validate and explore JSON</span></button></li>
+              <li><button type="button" data-tool="formatter" data-alias="beautify pretty format csv xml json"><span>Data Formatter</span><span>Beautify JSON, XML or CSV with colour and indentation</span></button></li>
+              <li><button type="button" data-tool="xml" data-alias="xml"><span>XML</span><span>Format and validate XML</span></button></li>
+              <li><button type="button" data-tool="converter" data-alias="convert csv"><span>Data Converter</span><span>Convert between JSON, XML and CSV</span></button></li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Encode and decode</h3>
+            <ul class="catalog">
+              <li><button type="button" data-tool="base64" data-alias="base64 encode decode"><span>Base64</span><span>Encode and decode Base64, with image preview</span></button></li>
+              <li><button type="button" data-tool="url" data-alias="url urlencode percent html"><span>URL &amp; Encoding</span><span>URL, form and HTML encoding, plus a URL parser</span></button></li>
+              <li><button type="button" data-tool="jwt" data-alias="jwt token bearer claims"><span>JWT Decoder</span><span>Decode a JWT's header and payload. Never verifies the signature</span></button></li>
+              <li><button type="button" data-tool="hash" data-alias="md5 sha sha256 checksum hmac crc32"><span>Hash &amp; HMAC</span><span>MD5, SHA-1/256/384/512, CRC32 and HMAC</span></button></li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Privacy</h3>
+            <ul class="catalog">
+              <li><button type="button" data-tool="masker" data-alias="pii redact anonymise anonymize mask"><span>Data Masker</span><span>Find and mask personal data before you share it</span></button></li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Text</h3>
+            <ul class="catalog">
+              <li><button type="button" data-tool="text" data-alias="case slugify dedupe sort"><span>Text Toolkit</span><span>Case conversion, sorting, dedupe and escaping</span></button></li>
+              <li><button type="button" data-tool="diff" data-alias="diff compare"><span>Text Diff</span><span>Compare two texts line by line</span></button></li>
+              <li><button type="button" data-tool="regex" data-alias="regex pattern regexp"><span>Regex Tester</span><span>Test .NET regular expressions with live matches</span></button></li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Generate</h3>
+            <ul class="catalog">
+              <li><button type="button" data-tool="uuid" data-alias="guid uuid"><span>UUID Generator</span><span>Generate v4 and v7 UUIDs in bulk</span></button></li>
+              <li><button type="button" data-tool="password" data-alias="password secret random passphrase entropy"><span>Password Generator</span><span>Cryptographically random passwords, with an entropy readout</span></button></li>
+              <li><button type="button" data-tool="lorem" data-alias="lorem ipsum placeholder dummy filler"><span>Lorem Ipsum</span><span>Generate placeholder words, sentences or paragraphs</span></button></li>
+              <li><button type="button" data-tool="color" data-alias="color colour hex rgb hsl contrast"><span>Colour Converter</span><span>Hex, RGB, HSL and HSV, with WCAG contrast</span></button></li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Numbers and time</h3>
+            <ul class="catalog">
+              <li><button type="button" data-tool="timestamp" data-alias="epoch unix timestamp"><span>Timestamp Converter</span><span>Epoch, ISO 8601 and local time</span></button></li>
+              <li><button type="button" data-tool="cron" data-alias="cron crontab schedule quartz"><span>Cron Parser</span><span>Read a cron expression in English and see its next runs</span></button></li>
+              <li><button type="button" data-tool="number" data-alias="hex binary octal bitwise"><span>Number Base</span><span>Decimal, hex, binary, octal and bitwise operations</span></button></li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">A fresh install pins JSON, Data Formatter, Base64, JWT Decoder, Data Masker, Text Diff and Timestamp. The other twelve stay available from search and from Settings, Tools. Aliases are the ones the app actually searches: epoch, guid, redact, and the rest named above.</p>
+
+        <figure class="frame">
+          <img src="assets/tools.png" width="987" height="718" alt="dockdev Settings open on Tools. JSON, XML, Base64, URL and Encoding, JWT Decoder, Data Masker, Data Formatter, Data Converter and Text Toolkit are on. Hash and HMAC, Text Diff and Regex Tester are off.">
+          <figcaption>Settings, Tools. Each tool has its own switch. Enable all turns the rest on.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter" id="reach">
+      <div class="wrap">
+        <h2>Three ways to open a tool.</h2>
+        <ul class="facts">
+          <li><strong>Click the icon</strong> Left-click opens it. With reuse turned on, the click brings the open window forward. Shift+click always starts another.</li>
+          <li><strong>Search</strong> A glass card filters all nineteen tools, not only the ones on the dock. epoch finds Timestamp. guid finds UUID. redact finds the Data Masker.</li>
+          <li><strong>Drop a file</strong> Drop a .json on the dock and it opens in JSON. Drop it on a specific icon and that tool opens it, if it accepts the extension.</li>
+          <li><strong>Summon</strong> Ctrl+Alt+A brings the dock forward from anywhere. Change it, or give search its own shortcut, in Settings, Shortcuts.</li>
+        </ul>
+        <figure class="frame">
+          <img src="assets/jwt.png" width="885" height="677" alt="JWT Decoder under the dock. A note says the tool decodes a token's contents only and never verifies the signature. Header, payload and signature panes are empty.">
+          <figcaption>JWT Decoder tells you, in the window, that it never verifies the signature.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter" id="settings">
+      <div class="wrap">
+        <h2>Settings that feel like Windows.</h2>
+        <p class="intro">A Mica window. General, Tools, Appearance, Shortcuts, Dock, Documentation and About. Changes apply as you make them.</p>
+        <figure class="frame">
+          <img src="assets/settings.png" width="987" height="669" alt="dockdev Settings, General. Language is English. Open-window indicators are on. Reuse windows and Start with Windows are off. Backup offers Export and Import. Reset restores the dock.">
+          <figcaption>General. Language, indicators, window reuse, startup, backup and reset.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li><strong>Light, dark, or Windows</strong> High Contrast always wins over the theme you picked.</li>
+          <li><strong>Three icon sizes</strong> Small, medium and large. Medium matches the Windows 11 taskbar.</li>
+          <li><strong>Magnify, off until you want it</strong> Icons swell inside their cells. The window does not resize.</li>
+          <li><strong>Snap, then hide</strong> Drop the dock on a screen edge and it tucks behind that edge, behind the taskbar if you use the bottom. A notch and Ctrl+Alt+A bring it back.</li>
+          <li><strong>Eight languages</strong> English, Deutsch, Español, Français, हिन्दी, 日本語, Português (Brasil) and 简体中文. It follows Windows, or you pin one. No restart.</li>
+          <li><strong>Off the taskbar</strong> The dock is not in Alt-Tab. The tray icon is the handle that stays: show, hide, search, add a tool, settings, quit.</li>
+          <li><strong>Move it to another PC</strong> Export writes the dock, every tool setting and every preference to one file. Import replaces what is there. There is no merge.</li>
+          <li><strong>No admin rights</strong> Start with Windows is per user, and it shows up in Task Manager, Startup apps.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="chapter" id="download">
+      <div class="wrap-wide">
+        <h2>On your desktop in a minute.</h2>
+        <p class="intro">Same dock either way. The Store build updates itself. The zip is the portable copy.</p>
+        <div class="split">
+          <article>
+            <h3>Microsoft Store</h3>
+            <p>Install, update and remove it with Windows. The in-app update check is hidden here, because the Store delivers updates.</p>
+            <a class="button" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Get it from the Store</a>
+            <ul>
+              <li>Free. Category: developer tools.</li>
+              <li>Start with Windows uses the packaged startup task, still off until you turn it on.</li>
+              <li>Uninstall leaves your own data in %AppData%\dockdev.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Portable zip</h3>
+            <p>Unzip anywhere and run dockdev.exe. Self-contained: no .NET install and no Windows App Runtime install.</p>
+            <a class="quiet" href="https://github.com/framedparadox/dockdev/releases/latest">Download the latest zip</a>
+            <ul>
+              <li>x64 and ARM64 builds. There is no x86 build.</li>
+              <li>Settings live in %AppData%\dockdev. Set DOCKDEV_DATA_DIR to keep a copy somewhere else.</li>
+              <li>The update check is off until you turn it on. It never downloads or installs anything.</li>
+              <li>Releases are not code-signed yet. SmartScreen may ask for More info, then Run anyway.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="specs">
+      <div class="wrap-wide">
+        <h2>Tech specs</h2>
+        <dl class="specs">
+          <div>
+            <dt>Version</dt>
+            <dd class="num">1.1.0.0. The fourth component stays 0 because the Store reserves it.</dd>
+          </div>
+          <div>
+            <dt>Operating system</dt>
+            <dd>Windows 11, where it is designed and tested. Windows 10 version 1809 (build 17763) and later should also work. Acrylic, rounded corners and Mica look their best on Windows 11.</dd>
+          </div>
+          <div>
+            <dt>Architecture</dt>
+            <dd>x64 and ARM64. Separate native builds. No x86 build.</dd>
+          </div>
+          <div>
+            <dt>Built with</dt>
+            <dd>.NET 10 and WinUI 3. The published build is self-contained, so nothing else has to be installed.</dd>
+          </div>
+          <div>
+            <dt>Permissions</dt>
+            <dd>No administrator rights, at install or at run time. The Store package declares runFullTrust, which a full-trust desktop app needs for the window chrome, the tray icon and global shortcuts.</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>English, Deutsch, Español, Français, हिन्दी, 日本語, Português (Brasil), 简体中文. The Store listing itself is English. Translations are machine-assisted and not yet reviewed by native speakers.</dd>
+          </div>
+          <div>
+            <dt>Data</dt>
+            <dd>%AppData%\dockdev\dock.json. Plain JSON, exportable from Settings, General. Tool text is not saved.</dd>
+          </div>
+          <div>
+            <dt>Network</dt>
+            <dd>None, until you enable the update check in the portable build. That check asks GitHub whether a newer release exists and then offers the release page. It is hidden in the Store build.</dd>
+          </div>
+          <div>
+            <dt>Licence</dt>
+            <dd>MIT. Free and open source. Source on <a href="https://github.com/framedparadox/dockdev">GitHub</a>.</dd>
+          </div>
+          <div>
+            <dt>What it will not do</dt>
+            <dd>No plugin SDK, no x86 build, and no currency converter. A paste past 50 MB of text, or 256 MB read as bytes, is refused on purpose.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="chapter" id="whats-new">
+      <div class="wrap">
+        <h2>What changed in 1.1.0.0</h2>
+        <p class="intro">A stability release. Nothing a tool is handed should take the process down, or wedge it.</p>
+        <ul class="facts">
+          <li><strong>The app no longer closes itself</strong> Closing the last window used to quit dockdev, tray icon and shortcuts included. The event loop now outlives every window.</li>
+          <li><strong>Deep XML is refused</strong> A small document nested thousands of elements deep can no longer overflow the stack. It gets a plain error, the way an oversized file already did.</li>
+          <li><strong>The masker stays responsive</strong> A file that is mostly personal data no longer builds a row for every finding. Everything is still masked.</li>
+          <li><strong>Languages match again</strong> All eight string tables are back at parity, and the tests fail the build if they drift.</li>
+        </ul>
+        <a class="quiet more-link" href="changelog.html">Full changelog</a>
+      </div>
+    </section>
+
+    <section class="chapter" id="questions">
+      <div class="wrap">
+        <h2>Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I quit dockdev?</summary>
+            <p>Right-click the tray icon and choose Quit dockdev, right-click the dock background and choose Quit, or open Settings from the gear. The dock stays off the taskbar, so there is no taskbar close button.</p>
+          </details>
+          <details>
+            <summary>Where did the dock go after I snapped it?</summary>
+            <p>It auto-hides behind that edge. Move the pointer to the edge or onto the notch, press Ctrl+Alt+A, or click the tray icon. Turn auto-hide off in Settings, Dock to keep it visible.</p>
+          </details>
+          <details>
+            <summary>Does the masker send my data anywhere?</summary>
+            <p>No. It runs in the dockdev process, and it never logs the text it analyses or the findings it produces.</p>
+          </details>
+          <details>
+            <summary>Will a huge paste crash it?</summary>
+            <p>No. Past the size ceiling you get a specific message. Live highlighting backs off earlier, so a large document does not freeze the window.</p>
+          </details>
+        </div>
+        <a class="quiet more-link" href="faq.html">All questions</a>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="wrap">
+        <h2>Built in the open.</h2>
+        <p class="intro">dockdev is developed by <a href="about.html">Ajay Kontham</a> and published under the MIT License. Bug reports, feature requests and translation fixes are welcome.</p>
+        <p class="link-row">
+          <a class="quiet" href="https://github.com/framedparadox/dockdev">Source</a>
+          <a class="quiet" href="https://github.com/framedparadox/dockdev/issues">Issues</a>
+          <a class="quiet" href="feedback.html">Feedback</a>
+          <a class="quiet" href="https://github.com/sponsors/ajaykontham">Sponsor</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">dockdev</p>
+        <p>A floating dock of offline developer tools for Windows.</p>
+      </div>
+      <nav aria-label="Product">
+        <p class="foot-label">Product</p>
+        <a href="index.html#tools">Tools</a>
+        <a href="index.html#download">Download</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav aria-label="Help">
+        <p class="foot-label">Help</p>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="https://github.com/framedparadox/dockdev/issues">Issues</a>
+      </nav>
+      <nav aria-label="Elsewhere">
+        <p class="foot-label">Elsewhere</p>
+        <a href="apps.html">More apps</a>
+        <a href="about.html">Ajay Kontham</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a href="https://apps.microsoft.com/detail/9n9p794jzq7p">Microsoft Store</a>
+      </nav>
+    </div>
+    <p class="legal">Copyright © 2026 ʞɐ. Released under the <a href="https://github.com/framedparadox/dockdev/blob/main/LICENSE">MIT License</a>. Pictures are of dockdev 1.1 on Windows. Translations are machine-assisted. Windows and Microsoft Store are trademarks of the Microsoft group of companies. dockdev is an independent project.</p>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-json" viewBox="0 0 24 24">
+      <path d="M9 6.5c-1.7.3-2.6 1.3-2.6 2.8 0 1.3.7 2.1 2 2.5-1.3.4-2 1.2-2 2.5 0 1.6.9 2.6 2.6 2.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M15 6.5c1.7.3 2.6 1.3 2.6 2.8 0 1.3-.7 2.1-2 2.5 1.3.4 2 1.2 2 2.5 0 1.6-.9 2.6-2.6 2.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-lines" viewBox="0 0 24 24">
+      <path d="M6 8h12M6 12h9M6 16h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-xml" viewBox="0 0 24 24">
+      <path d="M9 8 6 12l3 4M15 8l3 4-3 4M13 7l-2 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-convert" viewBox="0 0 24 24">
+      <path d="M7 8h9M14 5.5 16.5 8 14 10.5M17 16H8M10 13.5 7.5 16 10 18.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-b64" viewBox="0 0 24 24">
+      <text x="12" y="16" text-anchor="middle" font-size="11" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="600" fill="currentColor">01</text>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 13.5a3.2 3.2 0 0 0 4.6.3l2.2-2.2a3.2 3.2 0 0 0-4.5-4.5l-1.2 1.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M14 10.5a3.2 3.2 0 0 0-4.6-.3l-2.2 2.2a3.2 3.2 0 0 0 4.5 4.5l1.2-1.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-key" viewBox="0 0 24 24">
+      <circle cx="9" cy="14" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M11.6 12.2 18 6.2M15.2 8.2l2.2 2.2M17.2 6.4l2 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-hash" viewBox="0 0 24 24">
+      <path d="M9 5.5 7.5 18.5M16.5 5.5 15 18.5M5.5 9.5h13M5 14.5h13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 4.5 18.5 7v5.2c0 3.6-2.6 6.2-6.5 7.3-3.9-1.1-6.5-3.7-6.5-7.3V7L12 4.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24">
+      <path d="M14 6.5 17.5 10 9 18.5H5.5V15L14 6.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-diff" viewBox="0 0 24 24">
+      <path d="M7 7h4M7 12h4M7 17h4M13 7h4M13 17h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-regex" viewBox="0 0 24 24">
+      <text x="12" y="16" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="currentColor">.*</text>
+    </symbol>
+    <symbol id="i-uuid" viewBox="0 0 24 24">
+      <rect x="5" y="5" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="13" y="5" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="5" y="13" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="13" y="13" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="6.5" y="11" width="11" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M9 11V8.5a3 3 0 0 1 6 0V11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-color" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 5.5v13" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 8.5V12l2.5 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24">
+      <rect x="5" y="6.5" width="14" height="12" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M5 10.5h14M8 5v3M16 5v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 5.2v1.8M12 17v1.8M5.2 12h1.8M17 12h1.8M7.2 7.2l1.3 1.3M15.5 15.5l1.3 1.3M16.8 7.2l-1.3 1.3M8.5 15.5l-1.3 1.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+  <script src="js/site.js"></script>
+</body>
+</html>

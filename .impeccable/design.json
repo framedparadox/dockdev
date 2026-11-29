@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T02:35:59Z",
+  "title": "Design System: dockdev",
+  "extensions": {
+    "colorMeta": {
+      "action": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "canonical": "#0071e3",
+        "tonalRamp": [
+          "#07005a",
+          "#00057f",
+          "#0036a4",
+          "#005bcb",
+          "#1d7ff2",
+          "#48a4ff",
+          "#6dcaff",
+          "#93f1ff"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Link Blue",
+        "canonical": "#0066cc",
+        "tonalRamp": [
+          "#030053",
+          "#001077",
+          "#00399c",
+          "#005dc2",
+          "#2b81e9",
+          "#51a5ff",
+          "#76cbff",
+          "#9bf1ff"
+        ]
+      },
+      "action-on-black": {
+        "role": "primary",
+        "displayName": "Black-chapter Blue",
+        "canonical": "#2997ff",
+        "tonalRamp": [
+          "#000054",
+          "#001378",
+          "#003b9d",
+          "#005fc3",
+          "#0083ea",
+          "#3ea8ff",
+          "#66ceff",
+          "#8df4ff"
+        ]
+      },
+      "dock-select": {
+        "role": "primary",
+        "displayName": "Dock Blue",
+        "canonical": "#0a84ff",
+        "tonalRamp": [
+          "#0a0060",
+          "#000084",
+          "#0033aa",
+          "#005ad1",
+          "#007ef9",
+          "#3ba4ff",
+          "#63caff",
+          "#89f1ff"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Studio Canvas",
+        "canonical": "#f5f5f7",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1d1f",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#252527",
+          "#424244",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef1"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Secondary Graphite",
+        "canonical": "#6e6e73",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#252529",
+          "#414146",
+          "#616165",
+          "#828287",
+          "#a4a4aa",
+          "#c8c8ce",
+          "#eeeef4"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Spec Line",
+        "canonical": "#d2d2d7",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#252528",
+          "#414146",
+          "#616165",
+          "#828286",
+          "#a4a4a9",
+          "#c8c8cd",
+          "#eeeef3"
+        ]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Chapter Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "muted-on-black": {
+        "role": "neutral",
+        "displayName": "Graphite on Black",
+        "canonical": "#a1a1a6",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#252528",
+          "#414146",
+          "#616165",
+          "#828287",
+          "#a4a4a9",
+          "#c8c8ce",
+          "#eeeef3"
+        ]
+      },
+      "dock": {
+        "role": "neutral",
+        "displayName": "Dock Graphite",
+        "canonical": "#1c1c1e",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#252527",
+          "#424244",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef1"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Form Red",
+        "canonical": "#9b1c1c",
+        "tonalRamp": [
+          "#370000",
+          "#5d0000",
+          "#830004",
+          "#aa2d29",
+          "#d2534a",
+          "#fa776c",
+          "#ff9c8f",
+          "#ffc1b3"
+        ]
+      },
+      "nav-frost": {
+        "role": "neutral",
+        "displayName": "Frosted Canvas",
+        "canonical": "rgba(245, 245, 247, 0.72)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero and page titles. Semibold, clamp(2.5rem, 6vw, 5rem), line-height 1.15, tracking -0.035em."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home chapter titles. Semibold, clamp(2rem, 4vw, 3rem), line-height 1.2, tracking -0.03em."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tool readout, install columns, and app groups. Semibold 28px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs, filled actions, and quiet links. Regular 17px, line-height 1.47059, tracking -0.022em."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Footer column titles and form labels. Semibold 14px. Navigation links are regular at the same size."
+      }
+    },
+    "shadows": [
+      {
+        "name": "window",
+        "value": "0 22px 50px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.06)",
+        "purpose": "Product screenshots."
+      },
+      {
+        "name": "dock-photo",
+        "value": "0 10px 28px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08)",
+        "purpose": "The picture of the real strip."
+      },
+      {
+        "name": "dock-strip",
+        "value": "0 16px 36px rgba(0, 0, 0, 0.18), 0 1px 2px rgba(0, 0, 0, 0.2)",
+        "purpose": "The interactive dock."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-expressive",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The only easing token. Dock tile background uses it over 160ms."
+      },
+      {
+        "name": "dock-magnify",
+        "value": "scale(1 + 0.55 * influence), influence = max(0, 1 - distance / 110px)",
+        "purpose": "Pointer-distance magnification. Peak scale is 1.55. Off when the visitor prefers reduced motion."
+      },
+      {
+        "name": "scroll",
+        "value": "smooth",
+        "purpose": "Document scrolling. Becomes auto when the visitor prefers reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav",
+        "value": "900px"
+      },
+      {
+        "name": "compact",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The filled action. Download and the other primary steps. Hover fills with Link Blue.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Download</a>",
+      "css": ".ds-btn-primary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-height: 44px;\n  padding: 8px 22px;\n  border: 0;\n  border-radius: 980px;\n  background: var(--blue, #0071e3);\n  color: var(--paper, #ffffff);\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n  font-size: 17px;\n  font-weight: 400;\n  letter-spacing: -0.016em;\n  line-height: 1.47059;\n  text-decoration: none;\n  cursor: pointer;\n}\n.ds-btn-primary:hover {\n  background: var(--blue-text, #0066cc);\n  color: #ffffff;\n  text-decoration: none;\n}\n.ds-btn-primary:focus-visible {\n  outline: 2px solid var(--blue, #0071e3);\n  outline-offset: 3px;\n}"
+    },
+    {
+      "name": "Quiet Link",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "The second action. Transparent, Link Blue, underline on hover.",
+      "html": "<a class=\"ds-btn-quiet\" href=\"#\">Portable zip</a>",
+      "css": ".ds-btn-quiet {\n  display: inline-flex;\n  align-items: center;\n  min-height: 44px;\n  padding: 0;\n  border: 0;\n  background: transparent;\n  color: var(--blue-text, #0066cc);\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n  font-size: 17px;\n  font-weight: 400;\n  letter-spacing: -0.022em;\n  text-decoration: none;\n  cursor: pointer;\n}\n.ds-btn-quiet:hover {\n  text-decoration: underline;\n  text-decoration-thickness: 1px;\n  text-underline-offset: 0.18em;\n}\n.ds-btn-quiet:focus-visible {\n  outline: 2px solid var(--blue, #0071e3);\n  outline-offset: 3px;\n}"
+    },
+    {
+      "name": "Quiet Link on Black",
+      "kind": "button",
+      "refersTo": "button-quiet-on-black",
+      "description": "The same quiet action on a black chapter, in Black-chapter Blue.",
+      "html": "<div class=\"ds-on-black\"><a class=\"ds-btn-quiet ds-on-dark\" href=\"#\">Read the privacy policy</a></div>",
+      "css": ".ds-on-black {\n  background: var(--black, #000000);\n  padding: 22px 24px;\n}\n.ds-on-dark {\n  display: inline-flex;\n  align-items: center;\n  min-height: 44px;\n  padding: 0;\n  border: 0;\n  background: transparent;\n  color: var(--blue-on-black, #2997ff);\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n  font-size: 17px;\n  font-weight: 400;\n  letter-spacing: -0.022em;\n  text-decoration: none;\n  cursor: pointer;\n}\n.ds-on-dark:hover {\n  text-decoration: underline;\n  text-decoration-thickness: 1px;\n  text-underline-offset: 0.18em;\n}\n.ds-on-dark:focus-visible {\n  outline: 2px solid var(--blue-on-black, #2997ff);\n  outline-offset: 3px;\n}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Frosted 48px bar. Lowercase wordmark, regular links, current item in Link Blue, Download as a small blue pill.",
+      "html": "<header class=\"ds-nav\">\n  <a class=\"ds-wordmark\" href=\"#\">dockdev</a>\n  <nav class=\"ds-links\" aria-label=\"Primary\">\n    <a href=\"#\">Tools</a>\n    <a href=\"#\" aria-current=\"page\">FAQ</a>\n    <a class=\"ds-download\" href=\"#\">Download</a>\n  </nav>\n</header>",
+      "css": ".ds-nav {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 16px;\n  min-height: 48px;\n  padding: 0 16px;\n  background: rgba(245, 245, 247, 0.72);\n  border-bottom: 1px solid rgba(0, 0, 0, 0.08);\n  backdrop-filter: saturate(180%) blur(20px);\n  -webkit-backdrop-filter: saturate(180%) blur(20px);\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n}\n.ds-wordmark {\n  color: var(--ink, #1d1d1f);\n  font-size: 19px;\n  font-weight: 600;\n  letter-spacing: -0.02em;\n  text-decoration: none;\n  min-height: 44px;\n  display: inline-flex;\n  align-items: center;\n}\n.ds-links {\n  display: flex;\n  align-items: center;\n  gap: 4px;\n}\n.ds-links a {\n  color: var(--ink, #1d1d1f);\n  text-decoration: none;\n  font-size: 14px;\n  font-weight: 400;\n  letter-spacing: -0.01em;\n  padding: 6px 10px;\n  border-radius: 980px;\n  min-height: 32px;\n  display: inline-flex;\n  align-items: center;\n}\n.ds-links a:hover,\n.ds-links a[aria-current=\"page\"] {\n  color: var(--blue-text, #0066cc);\n  text-decoration: none;\n}\n.ds-download {\n  background: var(--blue, #0071e3);\n  color: #ffffff !important;\n  padding-inline: 14px;\n  margin-left: 6px;\n}\n.ds-download:hover {\n  background: var(--blue-text, #0066cc);\n  color: #ffffff !important;\n}\n.ds-links a:focus-visible {\n  outline: 2px solid var(--blue, #0071e3);\n  outline-offset: 3px;\n}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Search and feedback fields. Paper, 12px corners, Spec Line. Focus border and ring are Action Blue. Invalid border is Form Red.",
+      "html": "<label class=\"ds-field\">Email\n  <input class=\"ds-input\" type=\"email\" placeholder=\"Optional, if you want a reply\">\n</label>",
+      "css": ".ds-field {\n  display: grid;\n  gap: 6px;\n  max-width: 420px;\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n  font-size: 14px;\n  font-weight: 600;\n  letter-spacing: -0.022em;\n  color: var(--ink, #1d1d1f);\n}\n.ds-input {\n  width: 100%;\n  min-height: 44px;\n  padding: 10px 14px;\n  border-radius: 12px;\n  border: 1px solid var(--line, #d2d2d7);\n  background: var(--paper, #ffffff);\n  color: var(--ink, #1d1d1f);\n  font: 400 17px/1.47059 var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n  letter-spacing: -0.022em;\n}\n.ds-input::placeholder {\n  color: var(--secondary, #6e6e73);\n  font-weight: 400;\n}\n.ds-input:hover {\n  border-color: var(--line, #d2d2d7);\n}\n.ds-input:focus-visible {\n  border-color: var(--blue, #0071e3);\n  outline: 2px solid var(--blue, #0071e3);\n  outline-offset: 0;\n}\n.ds-input[aria-invalid=\"true\"] {\n  border-color: var(--danger, #9b1c1c);\n}"
+    },
+    {
+      "name": "Hairline Fact",
+      "kind": "custom",
+      "refersTo": "fact-row",
+      "description": "A repeated fact. Semibold name, graphite description, 1px Spec Line, no card.",
+      "html": "<ul class=\"ds-facts\">\n  <li><strong>Summon</strong> Ctrl+Alt+A brings the dock forward from anywhere.</li>\n  <li><strong>Search</strong> Type from anywhere once that shortcut is set.</li>\n</ul>",
+      "css": ".ds-facts {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n  max-width: 460px;\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n}\n.ds-facts li {\n  padding: 18px 28px 18px 0;\n  border-top: 1px solid var(--line, #d2d2d7);\n  font-size: 15px;\n  line-height: 1.45;\n  color: var(--secondary, #6e6e73);\n}\n.ds-facts strong {\n  display: block;\n  color: var(--ink, #1d1d1f);\n  font-size: 17px;\n  font-weight: 600;\n  letter-spacing: -0.02em;\n  margin-bottom: 4px;\n}"
+    },
+    {
+      "name": "Question",
+      "kind": "custom",
+      "refersTo": "disclosure",
+      "description": "A disclosure on the hairline. The chevron is two borders, not an icon.",
+      "html": "<details class=\"ds-faq\" open>\n  <summary>Where did the dock go?</summary>\n  <p>It auto-hides at the edge. Move the pointer there, or press the summon shortcut.</p>\n</details>",
+      "css": ".ds-faq {\n  border-top: 1px solid var(--line, #d2d2d7);\n  border-bottom: 1px solid var(--line, #d2d2d7);\n  max-width: 520px;\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n}\n.ds-faq summary {\n  cursor: pointer;\n  list-style: none;\n  padding: 18px 28px 18px 0;\n  font-weight: 600;\n  letter-spacing: -0.02em;\n  color: var(--ink, #1d1d1f);\n  position: relative;\n}\n.ds-faq summary::-webkit-details-marker {\n  display: none;\n}\n.ds-faq summary::after {\n  content: \"\";\n  position: absolute;\n  right: 6px;\n  top: 24px;\n  width: 8px;\n  height: 8px;\n  border-right: 1.5px solid var(--ink, #1d1d1f);\n  border-bottom: 1.5px solid var(--ink, #1d1d1f);\n  transform: rotate(45deg);\n}\n.ds-faq[open] summary::after {\n  transform: rotate(225deg);\n  top: 28px;\n}\n.ds-faq p {\n  margin: 0 0 18px;\n  color: var(--secondary, #6e6e73);\n  padding-right: 28px;\n  font-weight: 400;\n  font-size: 17px;\n  line-height: 1.47059;\n  letter-spacing: -0.022em;\n}\n.ds-faq summary:focus-visible {\n  outline: 2px solid var(--blue, #0071e3);\n  outline-offset: 3px;\n}"
+    },
+    {
+      "name": "Code Sample",
+      "kind": "custom",
+      "refersTo": "code-sample",
+      "description": "A shipped sample. Paper, Spec Line, 12px corners, 13px system mono.",
+      "html": "<pre class=\"ds-code\">{\n  \"name\": \"dockdev\",\n  \"offline\": true\n}</pre>",
+      "css": ".ds-code {\n  margin: 0;\n  max-width: 360px;\n  padding: 14px 16px;\n  background: var(--paper, #ffffff);\n  border-radius: 12px;\n  border: 1px solid var(--line, #d2d2d7);\n  color: var(--ink, #1d1d1f);\n  font-family: var(--mono, ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, \"Liberation Mono\", monospace);\n  font-size: 13px;\n  line-height: 1.45;\n  letter-spacing: 0;\n  white-space: pre;\n}"
+    },
+    {
+      "name": "Window",
+      "kind": "card",
+      "refersTo": "window",
+      "description": "A pictured product window. 18px corners and the soft window shadow. Caption underneath in Secondary Graphite.",
+      "html": "<figure class=\"ds-window\">\n  <div class=\"ds-window-plate\" role=\"img\" aria-label=\"Product window\"></div>\n  <figcaption>The dock sits above the tool it just opened.</figcaption>\n</figure>",
+      "css": ".ds-window {\n  margin: 0;\n  width: 280px;\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n}\n.ds-window-plate {\n  height: 168px;\n  border-radius: 18px;\n  background: var(--canvas, #f5f5f7);\n  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.06);\n}\n.ds-window figcaption {\n  margin-top: 14px;\n  color: var(--secondary, #6e6e73);\n  font-size: 14px;\n  line-height: 1.43;\n  letter-spacing: -0.022em;\n}"
+    },
+    {
+      "name": "Dock",
+      "kind": "custom",
+      "refersTo": "dock-strip",
+      "description": "The product strip. On the page, scale follows pointer distance and peaks at 1.55 within 110px. This snippet shows that peak on hover. Reduced motion keeps the tiles still.",
+      "html": "<div class=\"ds-dock\" role=\"toolbar\" aria-label=\"dockdev tools\">\n  <button class=\"ds-dock-item\" type=\"button\" aria-pressed=\"true\">\n    <svg viewBox=\"0 0 22 22\" width=\"22\" height=\"22\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"15\" height=\"15\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>\n    <span class=\"ds-dock-tip\">JSON</span>\n  </button>\n  <button class=\"ds-dock-item\" type=\"button\">\n    <svg viewBox=\"0 0 22 22\" width=\"22\" height=\"22\" aria-hidden=\"true\"><path d=\"M6 7h10M6 11h10M6 15h6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>\n    <span class=\"ds-dock-tip\">Data Formatter</span>\n  </button>\n  <button class=\"ds-dock-item\" type=\"button\">\n    <svg viewBox=\"0 0 22 22\" width=\"22\" height=\"22\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"6.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>\n    <span class=\"ds-dock-tip\">Hash</span>\n  </button>\n</div>",
+      "css": ".ds-dock {\n  display: flex;\n  align-items: flex-end;\n  gap: 2px;\n  width: max-content;\n  padding: 28px 12px 10px;\n  border-radius: 18px;\n  background: var(--dock, #1c1c1e);\n  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.18), 0 1px 2px rgba(0, 0, 0, 0.2);\n}\n.ds-dock-item {\n  position: relative;\n  width: 46px;\n  height: 46px;\n  display: grid;\n  place-items: center;\n  border: 0;\n  border-radius: 12px;\n  background: transparent;\n  color: #ffffff;\n  cursor: pointer;\n  transform-origin: center bottom;\n  transition: background 160ms cubic-bezier(0.16, 1, 0.3, 1);\n}\n.ds-dock-item[aria-pressed=\"true\"] {\n  background: rgba(255, 255, 255, 0.14);\n}\n.ds-dock-item[aria-pressed=\"true\"]::after {\n  content: \"\";\n  position: absolute;\n  left: 14px;\n  right: 14px;\n  bottom: 4px;\n  height: 2px;\n  border-radius: 2px;\n  background: #0a84ff;\n}\n.ds-dock-item:hover {\n  transform: scale(1.55);\n}\n.ds-dock-tip {\n  position: absolute;\n  left: 50%;\n  bottom: calc(100% + 8px);\n  transform: translateX(-50%);\n  background: rgba(29, 29, 31, 0.92);\n  color: #ffffff;\n  font-family: var(--font, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif);\n  font-size: 12px;\n  letter-spacing: 0;\n  line-height: 1.35;\n  padding: 6px 8px;\n  border-radius: 6px;\n  white-space: nowrap;\n  opacity: 0;\n}\n.ds-dock-item:hover .ds-dock-tip,\n.ds-dock-item:focus-visible .ds-dock-tip {\n  opacity: 1;\n}\n.ds-dock-item:focus-visible {\n  outline: 2px solid var(--blue, #0071e3);\n  outline-offset: 3px;\n}\n@media (prefers-reduced-motion: reduce) {\n  .ds-dock-item {\n    transition: none;\n  }\n  .ds-dock-item:hover {\n    transform: none;\n  }\n}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Apple Product Page",
+    "overview": "dockdev\u2019s site is an Apple software product page. The canvas is a cool light gray, the type is the system San Francisco stack, and a single blue carries every action. Chapters are wide and quiet. A full-bleed black band is the inversion, used when the page states the promise. Pictured windows float on a soft shadow with the corner radius of a desktop window. Navigation, buttons, fields, and lists sit flat.\n\nDensity stays editorial. A headline opens the section, a gray lead explains it, and repeated facts fall into hairline rows. The dock is the dense object on the page: a dark strip of the product\u2019s own tools, with pointer-distance magnification. The same world covers the home page and the reading pages (changelog, feedback, apps, questions, about, privacy). Reading pages center the title, then return to the column. Feedback is the only form. Black is a chapter inside the light page.\n\nThe wordmark is the lowercase product name, dockdev, beside the 22px mark.",
+    "keyCharacteristics": [
+      "Cool light canvas, near-black ink, and one action blue",
+      "System San Francisco for display and text, system mono for samples",
+      "Pill actions, 18px window corners, and 12px fields",
+      "Hairline rows for tools, facts, questions, releases, and apps",
+      "Frosted 48px navigation with Download kept as a blue pill",
+      "Soft shadow only under a pictured window or the dock",
+      "Full-bleed black chapters, with links shifted to the lighter blue",
+      "Two weights: regular and semibold"
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Action Blue is the only filled accent. It fills the primary action, the focus ring, the text selection, and the caret. Links on the canvas, the current navigation item, and the hover fill of a primary action use Link Blue. Links on a black chapter use Black-chapter Blue. Dock Blue is the selection pip inside the dock and does not appear anywhere else.",
+        "section": "colors"
+      },
+      {
+        "name": "The System Face Rule",
+        "body": "The page requests San Francisco from the system and does not load a webfont. Headlines use the display stack. Body, navigation, actions, and fields use the text stack. Samples use the mono stack, with tracking set to zero.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Type is regular (400) or semibold (600). Semibold is for headlines, the wordmark, footer column titles, form labels, and the name in a row. Body, leads, and actions stay regular.",
+        "section": "typography"
+      },
+      {
+        "name": "The Open on the Headline Rule",
+        "body": "A page and a chapter start on the headline. The lead or intro follows in Secondary Graphite. A small label does not sit above the headline.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Columns Rule",
+        "body": "Prose uses the 980px column. The feedback form sits in that column and stops at 640px. Navigation, footer, comparison, catalog, install, and specs use the 1120px column. Long reading stops at 68 characters.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Chrome Rule",
+        "body": "Buttons, fields, the navigation, and list rows do not cast shadows. A shadow is reserved for a pictured window and the dock.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Black Chapter Rule",
+        "body": "A black chapter is a full-bleed band of Chapter Black. Primary text is Studio Canvas, secondary text is Graphite on Black, and links are Black-chapter Blue.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Three Corners Rule",
+        "body": "An action or a desktop navigation link is a pill (980px). A field, a code sample, and a dock tile use 12px. A pictured window and the dock shell use 18px. A list row is square. Collapsed navigation links use 8px and stretch to the row.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Hairline List Rule",
+        "body": "Tools, facts, specs, questions, releases, apps, and link lists are rows separated by a 1px Spec Line. They are not cards, and they do not each carry an icon.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do set the page background to Studio Canvas (#f5f5f7) and the text to Ink (#1d1d1f), in the system San Francisco stack.",
+      "Do use Action Blue (#0071e3) for a filled action, the 2px focus ring at a 3px offset, text selection, and the caret.",
+      "Do use Link Blue (#0066cc) for links on the canvas, the current navigation item, and the hover fill of a filled action.",
+      "Do use Black-chapter Blue (#2997ff) for links on Chapter Black.",
+      "Do separate repeated rows with a 1px Spec Line (#d2d2d7).",
+      "Do round an action to a pill (980px), a field and a code block to 12px, and a pictured window and the dock shell to 18px.",
+      "Do keep a filled action, a field, the wordmark, and a collapsed navigation row at least 44px tall.",
+      "Do turn off dock magnification and smooth scrolling when the visitor prefers reduced motion."
+    ],
+    "donts": [
+      "Don't introduce a second accent hue, a gradient fill, or a dark theme. Chapter Black is a full-bleed band inside the light page.",
+      "Don't put a shadow on a button, a field, the navigation, or a list row.",
+      "Don't lay tools or features out as a grid of equal cards with an icon in each one. The dock is the only row of icons.",
+      "Don't load a webfont over the system San Francisco stack.",
+      "Don't inset or round a black chapter.",
+      "Don't use Form Red (#9b1c1c) outside an invalid feedback field or that form's error status."
+    ]
+  }
+}

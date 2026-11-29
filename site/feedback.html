@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback — dockdev</title>
+  <meta name="description" content="Send dockdev a bug, a suggestion, a translation fix, or a note. It opens your mail app or a GitHub issue. This page stores nothing.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://framedparadox.github.io/dockdev/feedback.html">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-bar">
+      <a class="wordmark" href="index.html"><img src="assets/mark.png" alt="" width="22" height="22">dockdev</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="index.html#tools">Tools</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html" aria-current="page">Feedback</a>
+        <a href="apps.html">Apps</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a class="nav-download" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Download</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Feedback</h1>
+        <p>Bug reports, ideas, translation fixes and the things that feel off. If you want a reply, leave an email. This page does not keep a copy.</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <form class="form" data-feedback action="mailto:dev@framedparadox.com" method="post" enctype="text/plain">
+        <label>
+          Name
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Optional">
+        </label>
+        <label>
+          Email
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="Optional, if you want a reply" inputmode="email">
+        </label>
+        <label>
+          Type
+          <select id="type" name="type">
+            <option>Bug</option>
+            <option>Suggestion</option>
+            <option>Translation</option>
+            <option>Praise</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea id="message" name="message" required placeholder="What happened, or what you wish the dock did."></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="button" type="submit">Send by email</button>
+          <button class="quiet" id="open-issue" type="button">Open a GitHub issue</button>
+        </div>
+        <p class="form-status" id="form-status" role="status"></p>
+        <div class="composed" id="composed" hidden>
+          <label>
+            Your note
+            <textarea id="composed-body" readonly></textarea>
+          </label>
+          <button class="quiet" id="copy-message" type="button">Copy the note</button>
+        </div>
+      </form>
+      <ul class="paths">
+        <li><strong>Bug.</strong> The useful place is a <a href="https://github.com/framedparadox/dockdev/issues">GitHub issue</a>. If it misbehaved, %Temp%\dockdev.log is the trace to attach. It does not contain text you pasted into a tool. Redact dock.json before attaching it if the problem is layout, because that file can hold paths.</li>
+        <li><strong>Suggestion.</strong> A feature, a rough edge, or a smaller way to do something you already do.</li>
+        <li><strong>Translation.</strong> The eight shipped languages are machine-assisted. A correction belongs in src/dockdev/Strings.</li>
+        <li><strong>Praise.</strong> What you want kept. Also welcome.</li>
+      </ul>
+      <p class="note">Email opens your mail app addressed to <a href="mailto:dev@framedparadox.com">dev@framedparadox.com</a>. If the machine has no mail app, copy the note. Nothing on this page is uploaded by the site.</p>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">dockdev</p>
+        <p>A floating dock of offline developer tools for Windows.</p>
+      </div>
+      <nav aria-label="Product">
+        <p class="foot-label">Product</p>
+        <a href="index.html#tools">Tools</a>
+        <a href="index.html#download">Download</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav aria-label="Help">
+        <p class="foot-label">Help</p>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="https://github.com/framedparadox/dockdev/issues">Issues</a>
+      </nav>
+      <nav aria-label="Elsewhere">
+        <p class="foot-label">Elsewhere</p>
+        <a href="apps.html">More apps</a>
+        <a href="about.html">Ajay Kontham</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a href="https://apps.microsoft.com/detail/9n9p794jzq7p">Microsoft Store</a>
+      </nav>
+    </div>
+    <p class="legal">Copyright © 2026 ʞɐ. Released under the <a href="https://github.com/framedparadox/dockdev/blob/main/LICENSE">MIT License</a>. Windows and Microsoft Store are trademarks of the Microsoft group of companies. dockdev is an independent project.</p>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

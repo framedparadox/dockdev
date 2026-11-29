@@ -39,3 +39,5 @@ artifacts/
 *.log
 
 docs/devdock-design-document.md
+
+.impeccable/review/

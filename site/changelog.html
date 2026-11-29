@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Changelog — dockdev</title>
+  <meta name="description" content="What changed in dockdev 1.1.0.0 and 1.0.0.0. Stability fixes, the masker, language parity, and the first release.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://framedparadox.github.io/dockdev/changelog.html">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-bar">
+      <a class="wordmark" href="index.html"><img src="assets/mark.png" alt="" width="22" height="22">dockdev</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="index.html#tools">Tools</a>
+        <a href="changelog.html" aria-current="page">Changelog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="apps.html">Apps</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a class="nav-download" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Download</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Changelog</h1>
+        <p>Notable changes, in the same order as the project changelog. Versions are Major.Minor.Build.0 because the Store reserves the fourth component.</p>
+      </div>
+    </header>
+    <div class="wrap stack">
+      <article class="release">
+        <h2 class="num">1.1.0.0</h2>
+        <p class="when">Stability and reliability. dockdev is an always-on tray utility, so nothing a tool is handed — however malformed, however large — may take the process down or wedge it.</p>
+        <h3>Fixed</h3>
+        <ul>
+          <li><strong>The app no longer closes itself.</strong> A WinUI desktop app quits when its last window closes. The dock was normally the only one, so Alt+F4, an unhandled fault in its content, or the close-and-recreate a language change performs each ended the whole process, tray icon and global shortcuts included. The event loop now outlives every window. The dock hides instead of closing on a close request it did not start, and a dock that goes down anyway is put back.</li>
+          <li><strong>Deeply nested XML can no longer crash the app.</strong> JSON was already depth-capped. XML was not, so a document under 100 KB, a few thousand elements deep, could overflow the call stack or exhaust memory on an indented format. XML is now refused past the same 256-level cap, with a plain error.</li>
+          <li><strong>The Data Masker no longer freezes on a large, dense file.</strong> A contacts export or a key dump could produce hundreds of thousands of findings, and the list built a row per finding. Everything is still masked. The individual-tuning list is capped, with a note for the remainder.</li>
+          <li><strong>Memory leaks behind repeated use.</strong> A replaced dock kept its visual tree reachable. A tool icon decode could pin its bitmap. The inline drop tip accumulated one copy per drop. All of those now release.</li>
+          <li><strong>Faults are contained.</strong> File pickers, tool commands, tool-window launches, the regex runner, drop handlers and the battery-saver backdrop callback are guarded. An app-wide handler logs and recovers underneath them.</li>
+          <li><strong>Every shipped language is complete again.</strong> Five interface strings had drifted out of the seven non-English tables, and five stale keys lingered. All eight languages are back at parity, and the test suite keeps them there.</li>
+        </ul>
+        <h3>Added</h3>
+        <ul>
+          <li><strong>Settings-button position.</strong> Put the gear at the start of the strip instead of the end.</li>
+          <li><strong>Enable all, in Tools.</strong> Turn on every tool in one action.</li>
+          <li><strong>Soak and stress tests.</strong> A headless suite pins the tool engines as pure and stateless. An opt-in UI suite drives every tool through repeated paste, transform and copy, and fails on a swallowed fault, an unresponsive window, or handle, GDI and memory growth.</li>
+        </ul>
+      </article>
+      <article class="release">
+        <h2 class="num">1.0.0.0</h2>
+        <p class="when">Initial release.</p>
+        <ul>
+          <li><strong>A floating dock of offline developer tools for Windows.</strong> Format and convert JSON, XML and CSV. Encode and decode Base64, URL, JWT and hashes. Mask personal data. Text, number and time utilities sit on the same strip. Everything runs locally, with no network access unless the optional update check is switched on.</li>
+        </ul>
+      </article>
+      <p class="note">The source of this page is <a href="https://github.com/framedparadox/dockdev/blob/main/CHANGELOG.md">CHANGELOG.md</a>. It follows Keep a Changelog.</p>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">dockdev</p>
+        <p>A floating dock of offline developer tools for Windows.</p>
+      </div>
+      <nav aria-label="Product">
+        <p class="foot-label">Product</p>
+        <a href="index.html#tools">Tools</a>
+        <a href="index.html#download">Download</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav aria-label="Help">
+        <p class="foot-label">Help</p>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="https://github.com/framedparadox/dockdev/issues">Issues</a>
+      </nav>
+      <nav aria-label="Elsewhere">
+        <p class="foot-label">Elsewhere</p>
+        <a href="apps.html">More apps</a>
+        <a href="about.html">Ajay Kontham</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a href="https://apps.microsoft.com/detail/9n9p794jzq7p">Microsoft Store</a>
+      </nav>
+    </div>
+    <p class="legal">Copyright © 2026 ʞɐ. Released under the <a href="https://github.com/framedparadox/dockdev/blob/main/LICENSE">MIT License</a>. Windows and Microsoft Store are trademarks of the Microsoft group of companies. dockdev is an independent project.</p>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

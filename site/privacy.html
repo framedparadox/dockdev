@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — dockdev</title>
+  <meta name="description" content="dockdev does not collect anything. No account, no telemetry, no analytics. The only network call is an update check you turn on yourself.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://framedparadox.github.io/dockdev/privacy.html">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-bar">
+      <a class="wordmark" href="index.html"><img src="assets/mark.png" alt="" width="22" height="22">dockdev</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="index.html#tools">Tools</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="apps.html">Apps</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a class="nav-download" href="https://apps.microsoft.com/detail/9n9p794jzq7p">Download</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Privacy policy</h1>
+        <p>Last updated 4 August 2026. Applies to dockdev for Windows 1.0 and later, as a portable zip from GitHub Releases and as a Microsoft Store app. This is the document Settings, About opens, and the one named for the Store listing.</p>
+      </div>
+    </header>
+    <article class="wrap measure stack">
+      <section class="release">
+        <h2>The short version</h2>
+        <p class="when">dockdev does not collect anything. There is no account, no telemetry, no analytics, no advertising, no crash-reporting service and no profiling. Everything you paste, open, format, decode, hash or mask is processed on your own PC, in the dockdev process, and is never transmitted anywhere.</p>
+      </section>
+      <section class="release">
+        <h2>What it stores, and where</h2>
+        <ul>
+          <li><strong>Dock layout, pinned tools, shortcuts and preferences.</strong> %AppData%\dockdev\dock.json, so the dock looks the same next time you sign in.</li>
+          <li><strong>A custom icon you choose.</strong> Referenced by path from dock.json. The image itself stays where you put it.</li>
+          <li><strong>A diagnostic log.</strong> %Temp%\dockdev.log, overwritten on every launch, so a crash or a window-placement fault leaves a trace.</li>
+        </ul>
+        <p class="note">That is the complete list of what dockdev writes. All of it stays on your device. None of it is uploaded, synchronised or backed up by dockdev. You can delete %AppData%\dockdev at any time. dockdev starts again from defaults.</p>
+        <p class="note">Tool content is never persisted. The text in a tool window lives in memory while that window is open and is discarded when it closes. There is no session restore, no history and no scratch cache.</p>
+        <p class="note">The diagnostic log never contains your content. It records window and layout events, failure reasons and exception types. The Data Masker logs neither the text it analyses nor the findings it produces.</p>
+      </section>
+      <section class="release">
+        <h2>Network</h2>
+        <p class="when">dockdev makes no network connection unless you turn one on.</p>
+        <p class="note">There is one networked capability, and it ships off. Check for updates, in Settings, About. When you enable it, dockdev asks https://api.github.com/repos/framedparadox/dockdev/releases/latest whether a newer release exists. The request carries no account, no token and no device identifier beyond the HTTP request itself. dockdev downloads and installs nothing. The most it does is offer a link to the release page. This capability is hidden in the Microsoft Store build, because the Store delivers updates.</p>
+        <p class="note">Every outbound call is gated by one component, Services/NetworkPolicy.cs, which refuses by default. An automated test fails the build if any other part of the code opens a connection around it. If you never enable the update check, dockdev opens no sockets.</p>
+      </section>
+      <section class="release">
+        <h2>Clipboard and files</h2>
+        <p class="when">dockdev never polls or reads the clipboard in the background. A tool window may check whether the clipboard holds text of a shape that tool understands, so it can offer a Paste clipboard chip. The content is read only if you click that chip, and only into that window.</p>
+        <p class="note">dockdev opens a file only when you pick it in the Windows file dialog or drop it on the dock. It uses the standard Windows file pickers, which grant access to that one file. It does not request broad filesystem access, does not index or scan your disk, and does not open anything you did not point it at.</p>
+      </section>
+      <section class="release">
+        <h2>Permissions</h2>
+        <p class="when">The Microsoft Store build declares one capability, runFullTrust. It is the capability every full-trust Win32 desktop app packaged as MSIX must declare. dockdev needs it for the Win32 window chrome — rounded corners, always-on-top, the notification-area icon and global shortcuts — which have no WinRT equivalent. dockdev does not request location, camera, microphone, contacts, calendar, health or broad-filesystem access, and it launches no other program.</p>
+      </section>
+      <section class="release">
+        <h2>Children</h2>
+        <p class="when">dockdev is a developer utility. It is not directed at children. Because it collects nothing, it holds no personal data about anyone, including children.</p>
+      </section>
+      <section class="release">
+        <h2>Your rights</h2>
+        <p class="when">Because dockdev holds no data about you on any server, there is nothing to request, export, correct or erase from the developer. Data it wrote on your PC is yours to inspect or delete:</p>
+        <ul>
+          <li><strong>Settings and layout.</strong> %AppData%\dockdev, also exportable from Settings, Backup.</li>
+          <li><strong>Diagnostic log.</strong> %Temp%\dockdev.log.</li>
+        </ul>
+        <p class="note">Uninstalling dockdev and deleting %AppData%\dockdev removes everything it ever wrote.</p>
+      </section>
+      <section class="release">
+        <h2>Third parties</h2>
+        <p class="when">dockdev contains no advertising SDK, no analytics SDK and no third-party service integration. Its only runtime dependencies are Microsoft's Windows App SDK and the .NET runtime, both shipped inside the app. No data is sold, shared or disclosed, because none is collected.</p>
+      </section>
+      <section class="release">
+        <h2>Changes and contact</h2>
+        <p class="when">Material changes are published in the policy file and noted in the release notes for the version that introduces them. The date above is the current revision.</p>
+        <p class="note">Questions or a privacy concern: open an issue at <a href="https://github.com/framedparadox/dockdev/issues">github.com/framedparadox/dockdev/issues</a>. The copy in the repository is <a href="https://github.com/framedparadox/dockdev/blob/main/docs/privacy-policy.md">docs/privacy-policy.md</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="foot">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">dockdev</p>
+        <p>A floating dock of offline developer tools for Windows.</p>
+      </div>
+      <nav aria-label="Product">
+        <p class="foot-label">Product</p>
+        <a href="index.html#tools">Tools</a>
+        <a href="index.html#download">Download</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav aria-label="Help">
+        <p class="foot-label">Help</p>
+        <a href="faq.html">FAQ</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="https://github.com/framedparadox/dockdev/issues">Issues</a>
+      </nav>
+      <nav aria-label="Elsewhere">
+        <p class="foot-label">Elsewhere</p>
+        <a href="apps.html">More apps</a>
+        <a href="about.html">Ajay Kontham</a>
+        <a href="https://github.com/framedparadox/dockdev">GitHub</a>
+        <a href="https://apps.microsoft.com/detail/9n9p794jzq7p">Microsoft Store</a>
+      </nav>
+    </div>
+    <p class="legal">Copyright © 2026 ʞɐ. Released under the <a href="https://github.com/framedparadox/dockdev/blob/main/LICENSE">MIT License</a>. Windows and Microsoft Store are trademarks of the Microsoft group of companies. dockdev is an independent project.</p>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
