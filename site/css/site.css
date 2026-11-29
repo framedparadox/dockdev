@@ -54,7 +54,6 @@ body {
   caret-color: var(--blue);
 }
 
-body,
 button,
 input,
 select,
@@ -984,48 +983,120 @@ pre {
 /* Apps */
 
 .app-group {
-  margin-top: 48px;
+  margin-top: 72px;
+}
+
+.app-group-head {
+  padding-bottom: 28px;
 }
 
 .app-group h2 {
-  font-size: 28px;
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
 }
 
-.app-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 8px 24px;
-  padding: 18px 0;
-  border-top: 1px solid var(--line);
-  align-items: baseline;
-}
-
-.app-row h3 {
-  font-size: 19px;
-  letter-spacing: -0.02em;
-}
-
-.app-row p {
-  grid-column: 1;
+.app-group-head p {
+  margin-top: 8px;
   color: var(--secondary);
-  font-size: 15px;
-  max-width: 62ch;
+  font-size: 19px;
+  line-height: 1.42;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: 20px 48px;
+  padding: 36px 0;
+  border-top: 1px solid var(--line);
+}
+
+.app-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 18px;
+}
+
+.app h3 {
+  font-size: 28px;
+  overflow-wrap: anywhere;
+}
+
+.app-tag {
+  margin-top: 8px;
+  color: var(--secondary);
+  max-width: 28ch;
 }
 
 .app-links {
-  grid-column: 2;
-  grid-row: 1 / span 2;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 14px;
-  justify-content: flex-end;
-  align-content: center;
+  gap: 0 18px;
+  margin-top: 10px;
+}
+
+.app-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.app-links a:hover {
+  text-decoration: underline;
+}
+
+.app-body {
+  max-width: var(--measure);
+}
+
+.app-features {
+  margin: 18px 0 0;
+  padding-left: 1.1em;
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.app-features li + li {
+  margin-top: 8px;
+}
+
+.app-features li::marker {
+  color: var(--line);
+}
+
+.app-meta {
+  margin: 22px 0 0;
+  font-size: 14px;
+  line-height: 1.43;
+}
+
+.app-meta div {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+
+.app-meta dt {
+  font-weight: 600;
+}
+
+.app-meta dd {
+  margin: 0;
+  color: var(--secondary);
 }
 
 .here {
+  display: inline-block;
   font-size: 13px;
   font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--blue-text);
+  margin-left: 6px;
+  vertical-align: middle;
 }
 
 /* Feedback */
@@ -1120,24 +1191,34 @@ pre {
 
 /* About */
 
-.about-mark {
-  font-family: var(--display);
-  font-size: clamp(4rem, 12vw, 8rem);
-  font-weight: 600;
-  letter-spacing: -0.04em;
-  line-height: 0.9;
-  margin: 12px 0 0;
+.about-head .portrait {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 18px;
 }
 
-.about-grid {
-  margin-top: 28px;
+.about-rows {
+  margin-top: 48px;
+}
+
+.about-row {
   display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
-  gap: 36px;
-  align-items: start;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: 16px 48px;
+  padding: 36px 0;
+  border-top: 1px solid var(--line);
 }
 
-.about-grid p + p {
+.about-row h2 {
+  font-size: 28px;
+}
+
+.about-body {
+  max-width: var(--measure);
+}
+
+.about-body p + p,
+.about-body p + .link-list {
   margin-top: 14px;
 }
 
@@ -1147,25 +1228,29 @@ pre {
   padding: 0;
 }
 
-.link-list li {
+.link-list li + li {
   border-top: 1px solid var(--line);
 }
 
 .link-list a {
   display: flex;
+  flex-wrap: wrap;
   min-height: 44px;
   align-items: center;
-  padding: 12px 0;
+  justify-content: space-between;
+  gap: 2px 18px;
+  padding: 10px 0;
   text-decoration: none;
 }
 
-.link-list a:hover {
+.link-list a:hover span:first-child {
   text-decoration: underline;
 }
 
-.portrait {
-  width: 72px;
-  height: 72px;
+.link-note {
+  color: var(--secondary);
+  font-size: 15px;
+  overflow-wrap: anywhere;
 }
 
 /* Footer */
@@ -1190,7 +1275,7 @@ pre {
   margin-bottom: 6px;
 }
 
-.foot p {
+.foot-grid > div p {
   color: var(--secondary);
   font-size: 14px;
   max-width: 32ch;
@@ -1288,7 +1373,8 @@ pre {
   .specs,
   .facts,
   .catalog,
-  .about-grid,
+  .app,
+  .about-row,
   .foot-grid,
   .compare-head,
   .compare-row {
@@ -1301,13 +1387,6 @@ pre {
     margin-top: 28px;
     padding-top: 28px;
     border-top: 1px solid var(--line);
-  }
-
-  .app-row,
-  .app-links {
-    grid-column: 1;
-    grid-row: auto;
-    justify-content: flex-start;
   }
 
   .compare-head {
